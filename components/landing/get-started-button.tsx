@@ -1,7 +1,7 @@
 'use client'
 
 import { ArrowRight, ChevronRight, UserRound, X } from 'lucide-react'
-import Link from 'next/link'
+import Link from '@/components/navigation-link'
 import { useRef } from 'react'
 
 export function GetStartedButton({ size = 'default' }: { size?: 'default' | 'large' }) {

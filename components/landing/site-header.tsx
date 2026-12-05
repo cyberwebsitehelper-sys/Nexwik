@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '@/components/navigation-link'
 import { EdgeLogo } from './edge-logo'
 import { GetStartedButton } from './get-started-button'
 

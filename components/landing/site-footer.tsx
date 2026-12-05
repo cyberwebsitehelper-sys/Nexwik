@@ -1,5 +1,5 @@
 import { Mail, MapPin, Phone } from 'lucide-react'
-import Link from 'next/link'
+import Link from '@/components/navigation-link'
 import { EdgeLogo } from './edge-logo'
 
 const columns = [
