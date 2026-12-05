@@ -3,15 +3,18 @@ export default function Loading() {
     <div
       role="status"
       aria-live="polite"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-background/60 text-foreground backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-foreground/15 px-6 text-foreground backdrop-blur-sm"
     >
-      <div className="flex items-center justify-center rounded-full border border-border bg-card/80 p-5 shadow-lg">
+      <div className="flex w-full max-w-xs flex-col items-center gap-4 rounded-3xl border border-card/70 bg-card/75 px-8 py-8 text-center shadow-2xl backdrop-blur-xl">
         <span
           aria-hidden="true"
-          className="h-10 w-10 animate-spin rounded-full border-4 border-brand/20 border-t-brand motion-reduce:animate-none"
+          className="h-11 w-11 animate-spin rounded-full border-4 border-brand/20 border-t-brand motion-reduce:animate-none"
         />
+        <div className="flex flex-col gap-1">
+          <p className="text-base font-semibold">Just a moment</p>
+          <p className="text-sm text-muted-foreground">Your page is loading</p>
+        </div>
       </div>
-      <span className="sr-only">Loading page, please wait.</span>
     </div>
   )
 }
